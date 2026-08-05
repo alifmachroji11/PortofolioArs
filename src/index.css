@@ -1,0 +1,57 @@
+/*
+  Jejak design tokens.
+  Palette + type scale live here so every component pulls from the same
+  source instead of hardcoding hex values. Change the mood of the whole
+  app by editing this file only.
+
+  Mood: calm, warm, paper-like — a quiet place to review your own work.
+  Fonts: Fraunces (display serif, a little personality) for headings,
+  Inter (neutral workhorse) for body text and UI chrome.
+*/
+@import "tailwindcss";
+@import "@fontsource/fraunces/400.css";
+@import "@fontsource/fraunces/500.css";
+@import "@fontsource/fraunces/600.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+
+@theme {
+  /* Warm neutrals — background/paper/ink */
+  --color-paper: #faf7f2;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f3eee4;
+  --color-border: #e6ddce;
+  --color-ink: #2b2620;
+  --color-ink-soft: #6f6656;
+  --color-ink-faint: #a89d89;
+
+  /* Accents — clay (primary actions) + sage (accept/positive) + rust (reject/warning) */
+  --color-clay: #ab6b47;
+  --color-clay-dark: #8f5638;
+  --color-clay-soft: #f1e0d3;
+  --color-sage: #63795f;
+  --color-sage-soft: #e2e9df;
+  --color-rust: #a24a3f;
+  --color-rust-soft: #f2dfda;
+
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --radius-card: 1rem;
+  --radius-control: 0.625rem;
+}
+
+html {
+  background-color: var(--color-paper);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--color-ink);
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+}
